@@ -1,8 +1,53 @@
 {
   "version": 1,
-  "updated_at": "2026-11-20",
-  "checked_at": "2026-11-20",
+  "updated_at": "2026-11-23",
+  "checked_at": "2026-11-23",
   "items": [
+    {
+      "id": "20261120-washu-adapt-ring-self-strengthening-hydrogel",
+      "published_at": "2026-11-20",
+      "added_at": "2026-11-23",
+      "materials": [
+        "PEG",
+        "α-环糊精",
+        "自增强水凝胶",
+        "3D打印",
+        "高性能高分子"
+      ],
+      "kind": "新材料与结构",
+      "title": "PEG/环糊精适应环水凝胶经机械训练后力学指标最高提升一个数量级",
+      "summary": "华盛顿大学构建由共价PEG网络与可重构α-环糊精晶域组成的适应环水凝胶。循环弯折使晶域沿应变方向碎裂、迁移和取向，机械训练后模量、强度、断裂能及疲劳阈值最高提升约一个数量级；材料已完成1万次关节式弯折和3D打印验证，但目前仅制得数十克，医疗用途尚属设想。",
+      "source_name": "华盛顿大学圣路易斯分校／Nature Materials",
+      "source_title": "Breakthrough material gets stronger the more it bends",
+      "url": "https://source.washu.edu/2026/11/breakthrough-material-gets-stronger-the-more-it-bends/",
+      "focus": "材料技术",
+      "region": "美国",
+      "date_basis": "学校官方研究说明发布于2026-11-20；对应Nature Materials论文于2026-11-05在线发表",
+      "verification_scope": "依据大学官方报道与论文公开摘要；1万次弯折属于实验室关节模型，当前制备规模为数十克，未表述为医疗器械验证或商业化"
+    },
+    {
+      "id": "20261120-eu-plastic-waste-export-ban-non-oecd",
+      "published_at": "2026-11-20",
+      "added_at": "2026-11-23",
+      "materials": [
+        "塑料废物",
+        "再生塑料",
+        "跨境运输",
+        "机械回收",
+        "化学回收"
+      ],
+      "kind": "政策与标准",
+      "title": "欧盟自11月21日起禁止向非OECD国家出口塑料废物",
+      "summary": "欧盟自2026年11月21日起禁止向非OECD国家出口塑料废物，包括拟回收的清洁非危险塑料；禁令至少持续至2029年5月21日，此后相关国家可提出接收申请。向OECD国家出口仍可进行，但将接受处理能力和环境无害化管理审查。该措施属于废物跨境流动规则，不等同再生料进口禁令或再生含量义务。",
+      "source_name": "欧盟委员会环境总司",
+      "source_title": "EU bans plastic waste exports to non-OECD countries from November 21",
+      "url": "https://environment.ec.europa.eu/news/eu-bans-plastic-waste-exports-non-oecd-countries-2026-11-20_en",
+      "focus": "材料技术",
+      "region": "欧盟",
+      "date_basis": "欧盟委员会说明发布于2026-11-20；禁令自2026-11-21开始适用，至少持续至2029-05-21",
+      "verification_scope": "依据欧盟委员会官方说明及《废物运输条例》(EU) 2024/1157；适用对象为塑料废物出口，不扩大解释为再生塑料产品进口禁令",
+      "regulatory_status": "已开始适用；非OECD国家塑料废物出口禁令至少持续至2029-05-21"
+    },
     {
       "id": "20261119-india-bacillus-pha-wheat-bran",
       "published_at": "2026-11-19",
