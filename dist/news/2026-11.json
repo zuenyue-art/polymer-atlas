@@ -1,6 +1,118 @@
 {
   "items": [
     {
+      "id": "20261125-tu-eindhoven-reversible-ring-force-network",
+      "published_at": "2026-11-25",
+      "added_at": "2026-11-27",
+      "materials": [
+        "动态聚合物网络",
+        "可逆成环",
+        "力响应材料",
+        "自增强材料",
+        "高性能高分子"
+      ],
+      "kind": "研究进展",
+      "title": "可逆成环拓扑为受力自增强动态聚合物网络提出通用设计框架",
+      "summary": "埃因霍温理工用粗粒化分子动力学提出可逆成环网络：受力时，闭环反应切断承载链段的拓扑可使断键反应随应力增加反而减少，并出现应变速率对外加应力的非单调响应。该框架面向防护材料和动态组织支架，但目前仅为模拟设计，尚无具体化学体系或实物验证。",
+      "source_name": "Communications Materials / Nature Portfolio",
+      "source_title": "Reversible ring formation enables force-responsive polymer networks",
+      "url": "https://doi.org/10.1038/s43246-026-01428-y",
+      "focus": "材料技术",
+      "region": "荷兰",
+      "date_basis": "同行评议开放获取论文于2026-11-25在线发表",
+      "verification_scope": "依据出版商公开摘要和开放全文；研究为粗粒化模拟，未宣称已合成材料或完成实验性能验证"
+    },
+    {
+      "id": "20261123-rpet-chabazite-nanofiber-dye-removal",
+      "published_at": "2026-11-23",
+      "added_at": "2026-11-27",
+      "materials": [
+        "rPET",
+        "PET",
+        "菱沸石",
+        "纳米纤维",
+        "废水处理"
+      ],
+      "kind": "新品与应用",
+      "title": "再生PET/菱沸石离心纺纤维在日光下循环去除染料",
+      "summary": "墨西哥团队把再生PET经离心纺丝制成纤维束，并物理固定天然菱沸石微晶；复合后水接触角由121°降至93°，便于吸附阳离子染料。日光条件下连续5个循环对亚甲蓝和罗丹明6G的去除率保持90%以上，但论文指出UV-Vis测试尚不能区分吸附、光解与表面转化。",
+      "source_name": "Fibers and Polymers / Springer Nature",
+      "source_title": "Recycled PET/Chabazite Composite Nanofibers: A Sustainable Material for Sunlight-Driven dye Removal",
+      "url": "https://doi.org/10.1007/s12221-026-01618-y",
+      "focus": "材料技术",
+      "region": "墨西哥",
+      "date_basis": "同行评议开放获取论文于2026-11-23在线发表",
+      "verification_scope": "依据出版商开放全文；循环去除率为实验室染料体系结果，机理尚未定量拆分，未涉及真实废水连续运行或中试"
+    },
+    {
+      "id": "20261120-basf-ecovio-m2351-eu-ce-mulch",
+      "published_at": "2026-11-20",
+      "added_at": "2026-11-27",
+      "materials": [
+        "ecovio",
+        "PBAT",
+        "PLA",
+        "生物降解地膜",
+        "可降解材料",
+        "EN 17033"
+      ],
+      "kind": "新品与应用",
+      "title": "ecovio M2351以EN 17033测试包支持欧盟可降解地膜CE合规",
+      "summary": "巴斯夫称ecovio M2351已按EN 17033取得土壤生物降解认证，可在常规吹膜设备上加工薄型农用地膜；其土壤、水环境降解及生态毒性数据可供成品制造商开展欧盟肥料产品法规2019/1009符合性评估和申请CE标志。材料本身合格不等于所有成品自动获CE。",
+      "source_name": "BASF",
+      "source_title": "BASF’s ecovio® supports CE-compliant soil-biodegradable mulch films under EU Fertilising Products Regulation 2019/1009",
+      "url": "https://www.basf.com/global/en/media/news-releases/2026/11/p-26-197",
+      "focus": "材料技术",
+      "region": "欧盟",
+      "date_basis": "BASF于2026-11-20发布；法规要求已适用，CE标志仍须由地膜成品制造商完成符合性评估",
+      "verification_scope": "依据BASF官方材料说明；已核对EN 17033认证、常规吹膜加工和测试数据用途，未将树脂认证表述为地膜成品自动获证",
+      "regulatory_status": "材料测试包可用于现行EU 2019/1009符合性评估；成品须单独评估并申请CE"
+    },
+    {
+      "id": "20261120-snu-elastic-n-type-semiconductor",
+      "published_at": "2026-11-20",
+      "added_at": "2026-11-27",
+      "materials": [
+        "共轭聚合物",
+        "n型半导体",
+        "可拉伸电子",
+        "光晶体管",
+        "高性能高分子"
+      ],
+      "kind": "研究进展",
+      "title": "溶解度驱动形貌解耦使n型聚合物半导体在100%应变下保持电子传输",
+      "summary": "首尔大学等在半结晶PySe主链中引入约10%的平面难溶PyF单元，以长程低结晶和局部有序聚集解耦延展性与电荷传输。三元共聚物初始电子迁移率约1.0 cm²/V·s，在100%应变下仍约0.5；光晶体管响应度15.8 A/W。结果为实验室器件验证。",
+      "source_name": "Science Advances / PubMed",
+      "source_title": "Solubility-driven morphological decoupling enables elastic electron-deficient semiconducting polymers for fully stretchable electronics",
+      "url": "https://doi.org/10.1126/sciadv.aej3331",
+      "focus": "材料技术",
+      "region": "韩国/澳大利亚",
+      "date_basis": "同行评议论文于2026-11-20发表于Science Advances",
+      "verification_scope": "依据PubMed公开摘要与首尔大学研究亮点；迁移率、应变和器件响应为论文报道值，未见量产或长期环境稳定性验证"
+    },
+    {
+      "id": "20261119-mit-interpenetrating-bottlebrush-ultrasound",
+      "published_at": "2026-11-19",
+      "added_at": "2026-11-27",
+      "materials": [
+        "瓶刷聚合物",
+        "互穿网络",
+        "弹性体",
+        "可穿戴超声",
+        "高性能高分子"
+      ],
+      "kind": "研究进展",
+      "title": "双网络瓶刷弹性体作为无液超声界面，连续成像可维持约9天",
+      "summary": "MIT与新加坡团队把两套低缠结瓶刷聚合物网络化学互穿，制得无水、柔软且可拉伸的低损耗弹性体，减少链段摩擦并传导超声。材料在仿体上连续成像约9天，人体跑步和30分钟骑行测试中未被汗液浸坏；目前仍为实验室样片，团队正简化制备。",
+      "source_name": "MIT News / Science",
+      "source_title": "Ultrasound imaging without the gel",
+      "url": "https://news.mit.edu/2026/ultrasound-imaging-without-gel-1119",
+      "focus": "材料技术",
+      "region": "美国/新加坡",
+      "date_basis": "MIT News与Science论文均于2026-11-19发布",
+      "verification_scope": "依据MIT官方研究报道及其链接论文；九天为仿体连续成像，人体测试为短时运动演示，未表述为医疗器械审批或长期临床验证"
+    },
+    {
       "id": "20261114-cncec-isosorbide-1kt-trial",
       "published_at": "2026-11-14",
       "added_at": "2026-11-23",
