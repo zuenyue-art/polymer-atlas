@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "20261128-turkiye-ai-plastic-binding-peptides",
+      "published_at": "2026-11-28",
+      "added_at": "2026-11-30",
+      "materials": [
+        "PET",
+        "聚酰胺",
+        "微塑料识别",
+        "塑料结合肽",
+        "人工智能筛选"
+      ],
+      "kind": "研究进展",
+      "title": "AI框架为PET等六类塑料生成180条候选结合肽，尚待实验验证",
+      "summary": "土耳其团队整合四类深度学习模型、三种优化算法与分子对接，对PET、尼龙、PE、PP、PS和PVC的200万余组肽—塑料数据建模，并为六类塑料生成180条候选结合肽。模型测试R²为0.806—0.891；结果可用于微塑料识别候选优选，但亲和力目前仍是预测值，尚未完成吸附实验验证。",
+      "source_name": "Scientific Reports / Nature Portfolio",
+      "source_title": "AI-driven design of plastic-binding peptides toward analytical recognition of multiple microplastic types",
+      "url": "https://doi.org/10.1038/s41598-026-81809-y",
+      "focus": "材料技术",
+      "region": "土耳其",
+      "date_basis": "同行评议开放获取论文于2026-11-28在线发表",
+      "verification_scope": "依据出版商公开摘要；候选肽、亲和力与选择性来自模型和分子对接，论文将其定位为后续实验优选工具，未表述为已完成真实塑料吸附或分选验证"
+    },
+    {
       "id": "20261119-sinopec-pbst-mulch-film-140k-mu",
       "published_at": "2026-11-24",
       "added_at": "2026-11-27",
