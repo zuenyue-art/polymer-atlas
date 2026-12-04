@@ -1,8 +1,76 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30",
-  "checked_at": "2026-11-30",
+  "updated_at": "2026-12-04",
+  "checked_at": "2026-12-04",
   "items": [
+    {
+      "id": "20261203-avantium-pef-food-contact-scope",
+      "published_at": "2026-12-03",
+      "added_at": "2026-12-04",
+      "materials": [
+        "PEF",
+        "FDCA",
+        "生物基聚酯",
+        "高阻隔包装",
+        "食品接触材料"
+      ],
+      "kind": "新品与应用",
+      "title": "Avantium扩大PEF在欧洲的食品接触适用范围：覆盖托盘、薄膜及油性食品",
+      "summary": "Avantium称其PEF牌号RP90N在欧洲的食品接触评估范围由瓶类刚性包装扩展至托盘、薄膜、袋和小袋，并覆盖酸性、油性食品及酒精度不超过20%的食品饮料，为高阻隔生物基PEF进入更多包装形态补充了合规依据。",
+      "source_name": "Avantium",
+      "source_title": "Avantium expands PEF food-contact application scope in Europe",
+      "url": "https://newsroom.avantium.com/avantium-expands-pef-food-contact-application-scope-in-europe/",
+      "focus": "材料技术",
+      "region": "欧洲",
+      "date_basis": "企业官网发布日",
+      "regulatory_status": "食品接触评估适用范围扩大"
+    },
+    {
+      "id": "20261201-korea-polyanion-polyester-composites",
+      "published_at": "2026-12-01",
+      "added_at": "2026-12-04",
+      "materials": [
+        "PET",
+        "PBT",
+        "BHET",
+        "玻纤增强材料",
+        "聚酯复合材料",
+        "化学回收"
+      ],
+      "kind": "回收与纯化",
+      "title": "可回收聚阴离子微球选择性解聚PET/PBT复合材料，并完整回收纤维",
+      "summary": "韩国团队用大孔聚阴离子微球温和醇解玻纤增强PET、PBT及聚酯纺织复合物，BHET收率分别达95.8±2.0%和90.5±2.6%；玻纤与棉纤维结构、化学性质保持完整，催化微球可经简单过滤和密度分级回收。",
+      "source_name": "Chemical Engineering Journal",
+      "source_title": "Recoverable polyanion bead catalysts for selective depolymerization and fiber recovery from polyester composites",
+      "url": "https://doi.org/10.1016/j.cej.2026.183070",
+      "focus": "材料技术",
+      "region": "韩国",
+      "date_basis": "期刊发布日期",
+      "verification_scope": "依据出版商摘要与Highlights整理"
+    },
+    {
+      "id": "20261130-doe-pet-glycol-esters-biological-upcycling",
+      "published_at": "2026-11-30",
+      "added_at": "2026-12-04",
+      "materials": [
+        "PET",
+        "BHET",
+        "MHET",
+        "PXDA",
+        "聚酰胺",
+        "生物升级回收"
+      ],
+      "kind": "回收与纯化",
+      "title": "工程菌直接吸收PET解聚酯中间体，串联醇解制高价值聚酰胺单体",
+      "summary": "美国团队发现大肠杆菌可直接摄取PET解聚中间体MHET和BHET，并以删除22个氧化还原酶基因的菌株稳定合成对苯二甲胺。该细胞级联与废瓶、聚酯织物催化醇解串联后，高价值聚酰胺单体总收率超过80%。",
+      "source_name": "U.S. Department of Energy, Office of Science",
+      "source_title": "Repurposing Plastic Waste: Engineered Bacteria Make Industrial Precursors from Plastic",
+      "url": "https://www.energy.gov/science/ber/articles/repurposing-plastic-waste-engineered-bacteria-make-industrial-precursors",
+      "focus": "材料技术",
+      "region": "美国",
+      "date_basis": "美国能源部专题发布日期",
+      "verification_scope": "美国能源部依据Science Advances论文发布的研究摘要"
+    },
     {
       "id": "20261127-wankai-100-biobased-pef-output",
       "published_at": "2026-11-27",
